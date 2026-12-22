@@ -1,0 +1,10 @@
+/target/
+*.so
+*.so.new
+__pycache__/
+*.py[cod]
+*.log
+*.rgb
+*.mcap
+*.shm
+stage-trace.csv

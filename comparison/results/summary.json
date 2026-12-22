@@ -1,0 +1,130 @@
+{
+  "stock": {
+    "published_results": 1200,
+    "source_id_start": 300,
+    "source_id_end": 1499,
+    "duration_s": 19.983956218,
+    "output_fps": 59.99812984578267,
+    "admitted_delta": 1200,
+    "drop_delta": 0,
+    "invalid_delta": 0,
+    "source_id_span": 1199,
+    "latency": {
+      "mean_ms": 32.1794699425,
+      "p50_ms": 32.134321,
+      "p95_ms": 34.602086,
+      "p99_ms": 35.70924
+    },
+    "queue_wait": {
+      "mean_ms": 0.04345276333333333,
+      "p50_ms": 0.03325,
+      "p95_ms": 0.097124,
+      "p99_ms": 0.114624
+    },
+    "rknn_run": {
+      "mean_ms": 30.612760634166666,
+      "p50_ms": 30.559922,
+      "p95_ms": 32.944271,
+      "p99_ms": 34.017301
+    },
+    "postprocess": {
+      "mean_ms": 0.3088818816666667,
+      "p50_ms": 0.163915,
+      "p95_ms": 0.616868,
+      "p99_ms": 0.66966
+    },
+    "reorder_wait": {
+      "mean_ms": 0.050982295,
+      "p50_ms": 0.041416,
+      "p95_ms": 0.092458,
+      "p99_ms": 0.108791
+    },
+    "workers_busy_fraction": {
+      "0": 0.6165551408635497,
+      "1": 0.6240750824787461,
+      "2": 0.6286885104203545
+    }
+  },
+  "p2": {
+    "published_results": 1043,
+    "source_id_start": 301,
+    "source_id_end": 1499,
+    "duration_s": 19.979752518,
+    "output_fps": 52.152798142081565,
+    "admitted_delta": 1042,
+    "drop_delta": 157,
+    "invalid_delta": 0,
+    "source_id_span": 1198,
+    "latency": {
+      "mean_ms": 100.84329127229147,
+      "p50_ms": 101.57035,
+      "p95_ms": 114.550832,
+      "p99_ms": 119.457487
+    },
+    "queue_wait": {
+      "mean_ms": 41.79881270853308,
+      "p50_ms": 42.636826,
+      "p95_ms": 54.692736,
+      "p99_ms": 58.260947
+    },
+    "rknn_run": {
+      "mean_ms": 55.66084406519655,
+      "p50_ms": 55.522812,
+      "p95_ms": 59.262519,
+      "p99_ms": 61.39312
+    },
+    "postprocess": {
+      "mean_ms": 1.5212834582933845,
+      "p50_ms": 0.786033,
+      "p95_ms": 2.956302,
+      "p99_ms": 3.139174
+    },
+    "reorder_wait": {
+      "mean_ms": 0.24784377277085332,
+      "p50_ms": 0.080208,
+      "p95_ms": 1.095196,
+      "p99_ms": 5.076695
+    },
+    "workers_busy_fraction": {
+      "0": 0.999325530534582,
+      "1": 0.9969347518221346,
+      "2": 0.9998038621351055
+    }
+  },
+  "comparison": {
+    "source_ids_in_both": 1043,
+    "unique_captured_frames_in_both": 300,
+    "small_box_area_px2": "<1024 using each prediction box",
+    "confidence_threshold": 0.25,
+    "matching": "greedy class-aware IoU >=0.5, both predicted boxes small",
+    "counts": {
+      "stock_small": 6384,
+      "p2_small": 9293,
+      "matched": 5926,
+      "stock_only": 458,
+      "p2_only": 3367
+    },
+    "by_class": {
+      "blue": {
+        "stock": 3091,
+        "p2": 4662,
+        "matched": 2950
+      },
+      "large_orange": {
+        "p2": 53,
+        "stock": 33,
+        "matched": 25
+      },
+      "orange": {
+        "stock": 8,
+        "p2": 12
+      },
+      "yellow": {
+        "stock": 3252,
+        "p2": 4566,
+        "matched": 2951
+      }
+    },
+    "caveat": "Predictions are not ground truth. Repeated replay frames are deduplicated by capture index; unmatched predictions are not necessarily errors or real cones."
+  }
+}

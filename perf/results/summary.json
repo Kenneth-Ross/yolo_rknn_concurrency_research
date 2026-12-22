@@ -1,0 +1,113 @@
+{
+  "frames": 1814,
+  "first_ordered_s": 5.017724789,
+  "last_ordered_s": 39.974549618,
+  "window_span_s": 34.956824829,
+  "output_fps": 51.86397817504137,
+  "accepted_delta": 1812,
+  "dropped_delta": 283,
+  "invalid_delta": 0,
+  "outstanding_mean": 5.667585446527013,
+  "outstanding_max": 6,
+  "total": {
+    "mean_ms": 102.66227329327454,
+    "p50_ms": 103.001449,
+    "p95_ms": 116.670494,
+    "p99_ms": 121.694954,
+    "max_ms": 135.413299
+  },
+  "stages": {
+    "Receive / admission": {
+      "mean_ms": 0.6159748649393605,
+      "p50_ms": 0.405702,
+      "p95_ms": 1.707683,
+      "p99_ms": 1.838057,
+      "max_ms": 2.32484
+    },
+    "Input queue": {
+      "mean_ms": 42.97433302425579,
+      "p50_ms": 43.548982,
+      "p95_ms": 55.206727,
+      "p99_ms": 59.386252,
+      "max_ms": 67.811794
+    },
+    "NPU input copy": {
+      "mean_ms": 0.3406804790518192,
+      "p50_ms": 0.304787,
+      "p95_ms": 0.525868,
+      "p99_ms": 1.294981,
+      "max_ms": 1.680851
+    },
+    "RKNN run": {
+      "mean_ms": 55.78601566703418,
+      "p50_ms": 55.426062,
+      "p95_ms": 59.901328,
+      "p99_ms": 63.060036,
+      "max_ms": 66.330441
+    },
+    "CPU postprocess": {
+      "mean_ms": 1.7414302138919515,
+      "p50_ms": 0.805571,
+      "p95_ms": 3.587738,
+      "p99_ms": 6.593029,
+      "max_ms": 7.376725
+    },
+    "Worker overhead": {
+      "mean_ms": 0.0030875253583241453,
+      "p50_ms": 0.002334,
+      "p95_ms": 0.003501,
+      "p99_ms": 0.004375,
+      "max_ms": 0.632616
+    },
+    "Result / ordered wait": {
+      "mean_ms": 0.263510697353914,
+      "p50_ms": 0.074957,
+      "p95_ms": 1.005069,
+      "p99_ms": 5.89158,
+      "max_ms": 15.105195
+    },
+    "Annotation + log calls": {
+      "mean_ms": 0.9372408213891952,
+      "p50_ms": 0.604616,
+      "p95_ms": 2.549713,
+      "p99_ms": 3.845568,
+      "max_ms": 9.960854
+    }
+  },
+  "workers": {
+    "0": {
+      "frames": 610,
+      "busy_fraction_observed": 0.999581756493288,
+      "worker_ms": {
+        "mean_ms": 57.369800959016395,
+        "p50_ms": 56.760711,
+        "p95_ms": 62.915073,
+        "p99_ms": 66.699393,
+        "max_ms": 73.16409
+      }
+    },
+    "1": {
+      "frames": 603,
+      "busy_fraction_observed": 0.9997803492726367,
+      "worker_ms": {
+        "mean_ms": 58.04711817412935,
+        "p50_ms": 57.561905,
+        "p95_ms": 63.363656,
+        "p99_ms": 67.216809,
+        "max_ms": 69.551859
+      }
+    },
+    "2": {
+      "frames": 601,
+      "busy_fraction_observed": 0.9996725089290575,
+      "worker_ms": {
+        "mean_ms": 58.20364583028286,
+        "p50_ms": 57.715614,
+        "p95_ms": 63.512987,
+        "p99_ms": 67.443131,
+        "max_ms": 70.401469
+      }
+    }
+  },
+  "caveat": "Worker busy fractions count start-to-end detector work for jobs emitted within the selected window, clipped to its boundaries. They exclude send blocking and are not hardware NPU utilization. Counters are asynchronous snapshots. Publication time includes calls to SDK, not subscriber delivery."
+}
